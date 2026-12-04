@@ -572,6 +572,7 @@ button {
 }
 
 .form-1 h3 {
+    text-align: center;
     padding: 10px 24px;
     border-radius: 25px;
     background-color: rgb(255, 255, 255);
